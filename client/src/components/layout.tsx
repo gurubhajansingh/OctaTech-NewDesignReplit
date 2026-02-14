@@ -4,6 +4,7 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { Menu, Zap, Instagram, Linkedin, Twitter, Mail, MapPin } from "lucide-react";
 import { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
+import logoWhiteWord from "@assets/OctaTech_(White_word)_logo_1771053649838.png";
 
 const links = [
   { href: "/", label: "Home" },
@@ -32,12 +33,11 @@ export function Navbar() {
     >
       <div className="container mx-auto px-4 h-20 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center group-hover:bg-primary/30 transition-colors">
-              <Zap className="w-6 h-6 text-primary" />
-            </div>
-            <span className="text-xl font-heading font-bold tracking-tight">
-              OctaTech <span className="text-primary">Studio</span>
-            </span>
+          <img 
+            src={logoWhiteWord} 
+            alt="OctaTech Studio" 
+            className="h-10 w-auto object-contain"
+          />
         </Link>
 
         {/* Desktop Nav */}
@@ -101,10 +101,11 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           <div className="space-y-4">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg bg-primary/20 flex items-center justify-center">
-                <Zap className="w-5 h-5 text-primary" />
-              </div>
-              <span className="text-lg font-heading font-bold">OctaTech</span>
+              <img 
+                src={logoWhiteWord} 
+                alt="OctaTech Studio" 
+                className="h-8 w-auto object-contain"
+              />
             </div>
             <p className="text-muted-foreground text-sm leading-relaxed">
               Research-driven digital agency building scalable, high-performance web solutions for forward-thinking businesses.
